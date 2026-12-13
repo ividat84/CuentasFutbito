@@ -570,7 +570,7 @@
     {
       "id": "1757285426766",
       "name": "Sergio Serrano",
-      "type": "F7",
+      "type": "F5/F7",
       "isRegular": true,
       "createdAt": "2025-09-07T22:50:26.767Z",
       "skill": "alto",
@@ -7412,6 +7412,6 @@
     }
   ],
   "footballs": [],
-  "exportDate": "2026-12-13T19:11:16.016Z",
+  "exportDate": "2026-12-13T19:11:22.892Z",
   "version": "2.0"
 }
