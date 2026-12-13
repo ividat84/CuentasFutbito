@@ -7442,9 +7442,16 @@
       "matchType": "F5",
       "reason": "",
       "createdAt": "2026-12-13T19:12:54.919Z"
+    },
+    {
+      "id": "1797189219584703",
+      "amount": -2,
+      "matchType": "F5",
+      "reason": "",
+      "createdAt": "2026-12-13T19:13:39.584Z"
     }
   ],
   "footballs": [],
-  "exportDate": "2026-12-13T19:12:55.625Z",
+  "exportDate": "2026-12-13T19:13:40.290Z",
   "version": "2.0"
 }
