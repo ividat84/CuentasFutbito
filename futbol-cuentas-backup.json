@@ -756,6 +756,15 @@
       "skill": "alto",
       "position": "medio",
       "createdAt": "2026-10-12T19:39:52.341Z"
+    },
+    {
+      "id": "1798226485313545",
+      "name": "Gonzalo",
+      "type": "F5",
+      "isRegular": false,
+      "skill": "medio",
+      "position": "",
+      "createdAt": "2026-12-25T19:21:25.313Z"
     }
   ],
   "transactions": [
@@ -7733,6 +7742,6 @@
     }
   ],
   "footballs": [],
-  "exportDate": "2026-12-25T19:19:31.799Z",
+  "exportDate": "2026-12-25T19:21:26.019Z",
   "version": "2.0"
 }
