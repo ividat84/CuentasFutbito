@@ -7142,6 +7142,16 @@
       "matchType": "F7",
       "reason": "",
       "createdAt": "2026-12-25T19:18:27.591Z"
+    },
+    {
+      "id": "1798226313833565",
+      "playerIds": [
+        "1759568432872"
+      ],
+      "amount": 10,
+      "matchType": "F5",
+      "reason": "",
+      "createdAt": "2026-12-25T19:18:33.833Z"
     }
   ],
   "generalTransactions": [
@@ -7693,6 +7703,6 @@
     }
   ],
   "footballs": [],
-  "exportDate": "2026-12-25T19:18:28.295Z",
+  "exportDate": "2026-12-25T19:18:34.538Z",
   "version": "2.0"
 }
